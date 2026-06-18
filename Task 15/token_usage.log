@@ -1,0 +1,82 @@
+[2026-06-18 11:47:17] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 11:47:17] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 11:47:18] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 11:47:19] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 11:47:19] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 11:47:19] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 11:47:19] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 11:47:19] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 11:47:20] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 11:47:20] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 11:47:21] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 11:47:22] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You
+[2026-06-18 11:50:52] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 11:50:52] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 11:50:54] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 11:50:55] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 11:50:55] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 11:50:55] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 11:50:55] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 11:50:55] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 11:50:56] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 11:50:56] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 11:50:57] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 11:50:57] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You
+[2026-06-18 12:07:00] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:07:00] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 12:07:02] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:03] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:03] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 12:07:03] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:07:03] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:07:04] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 12:07:05] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:05] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:07:06] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:07] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API k
+[2026-06-18 12:07:52] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:07:53] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 12:07:54] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:55] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:55] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 12:07:56] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:07:56] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:07:56] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 12:07:57] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:57] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:07:59] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:07:59] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API k
+[2026-06-18 12:09:07] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:09:07] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 12:09:08] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:09:10] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:09:10] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 12:09:10] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:09:10] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:09:10] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 12:09:12] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:09:12] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:09:13] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:12:03] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You
+[2026-06-18 12:13:34] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:13:35] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 12:13:36] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:13:37] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:13:37] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 12:13:37] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:13:37] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:13:38] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 12:13:39] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:13:39] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:13:40] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:15:10] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:15:10] status=success prompt=50 completion=10 total=60 query=Explain Docker containers.
+[2026-06-18 12:15:11] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:15:12] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
+[2026-06-18 12:15:12] status=success prompt=50 completion=10 total=60 query=What is a microservice?
+[2026-06-18 12:15:13] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:15:13] status=degraded prompt=0 completion=0 total=0 query=LLM call failed: simulated upstream Gemini error
+[2026-06-18 12:15:13] status=success prompt=50 completion=10 total=60 query=cache stats query A
+[2026-06-18 12:15:14] status=cache_fallback prompt=50 completion=10 total=60 query=LLM call exceeded 1s timeout
+[2026-06-18 12:15:14] status=success prompt=50 completion=10 total=60 query=What is Kubernetes?
+[2026-06-18 12:15:16] status=degraded prompt=0 completion=0 total=0 query=LLM call exceeded 1s timeout
